@@ -1,0 +1,151 @@
+{
+  "services": [
+    {
+      "id": "wedding-photography",
+      "name": "Wedding Photography",
+      "url": "services/#wedding-photography",
+      "summary": "From the nalangu and muhurtham to the last family portrait, we document every ritual with quiet, unobtrusive coverage and timeless colour.",
+      "includes": [
+        "Traditional + candid coverage by two photographers",
+        "Muhurtham, rituals and family portraits",
+        "Premium handmade wedding album",
+        "Online gallery for family and friends"
+      ],
+      "images": [
+        "canopy",
+        "ritual",
+        "henna"
+      ],
+      "related": [
+        "candid-photography",
+        "wedding-films"
+      ]
+    },
+    {
+      "id": "candid-photography",
+      "name": "Candid Photography",
+      "url": "services/#candid-photography",
+      "summary": "Unposed, honest frames — the stolen glance, the laughter of cousins, the tears of a proud appa. Real moments, beautifully lit.",
+      "includes": [
+        "Dedicated candid photographer",
+        "Natural-light and low-light expertise",
+        "Fine-art colour grading",
+        "Sneak peek within 72 hours"
+      ],
+      "images": [
+        "candid2",
+        "candid1",
+        "candid4"
+      ],
+      "related": [
+        "wedding-photography",
+        "pre-wedding-shoots"
+      ]
+    },
+    {
+      "id": "wedding-films",
+      "name": "Wedding Films",
+      "url": "services/#wedding-films",
+      "summary": "Cinematic wedding films and teasers shot on cinema cameras with gimbals and drones, edited with licensed music and real vows.",
+      "includes": [
+        "Cinematic highlight film (4–6 min)",
+        "Teaser for Instagram & WhatsApp",
+        "Full-length traditional video",
+        "Drone coverage where permitted"
+      ],
+      "images": [
+        "film1",
+        "kiss",
+        "film2"
+      ],
+      "related": [
+        "wedding-photography",
+        "engagement-reception"
+      ]
+    },
+    {
+      "id": "pre-wedding-shoots",
+      "name": "Pre-Wedding Shoots",
+      "url": "services/#pre-wedding-shoots",
+      "summary": "Relaxed couple sessions at beaches, temples, hill stations and heritage homes — planned around golden hour and your story.",
+      "includes": [
+        "Location scouting and planning",
+        "Styling and outfit guidance",
+        "Save-the-date video reel",
+        "Golden-hour sessions"
+      ],
+      "images": [
+        "pre1",
+        "pre2",
+        "pre4"
+      ],
+      "related": [
+        "candid-photography",
+        "wedding-films"
+      ]
+    },
+    {
+      "id": "engagement-reception",
+      "name": "Engagement & Reception",
+      "url": "services/#engagement-reception",
+      "summary": "Nichayathartham, ring ceremony and reception evenings covered with stage lighting, decor details and every guest greeting.",
+      "includes": [
+        "Stage and decor detail shots",
+        "Guest and family coverage",
+        "Evening and stage lighting setup",
+        "Same-week highlights"
+      ],
+      "images": [
+        "flowers",
+        "ring",
+        "decor"
+      ],
+      "related": [
+        "wedding-photography",
+        "events"
+      ]
+    },
+    {
+      "id": "maternity-newborn",
+      "name": "Maternity & Newborn",
+      "url": "services/#maternity-newborn",
+      "summary": "Gentle maternity portraits and safe, calm newborn sessions at home or in studio — including valaikaapu / seemantham ceremonies.",
+      "includes": [
+        "Valaikaapu & seemantham coverage",
+        "Outdoor and studio maternity",
+        "Newborn sessions with safe posing",
+        "Heirloom prints and frames"
+      ],
+      "images": [
+        "mat1",
+        "baby1",
+        "baby3"
+      ],
+      "related": [
+        "events",
+        "pre-wedding-shoots"
+      ]
+    },
+    {
+      "id": "events",
+      "name": "Birthdays & Events",
+      "url": "services/#events",
+      "summary": "First birthdays, puberty ceremonies, housewarmings and corporate events — vibrant coverage delivered quickly.",
+      "includes": [
+        "Birthday and family functions",
+        "Puberty and naming ceremonies",
+        "Corporate conferences and launches",
+        "Quick-turnaround edits"
+      ],
+      "images": [
+        "bday1",
+        "bday2",
+        "corp2"
+      ],
+      "related": [
+        "engagement-reception",
+        "maternity-newborn"
+      ]
+    }
+  ]
+}

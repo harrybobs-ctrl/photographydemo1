@@ -1,0 +1,107 @@
+/* Breakpoints tested: 320 · 360 · 375 · 390 · 393 · 414 · 430 · 768 · 820 · 1024 · 1280 · 1366 · 1440 · 1920 */
+
+/* Very small phones (iPhone SE, 320–359px) */
+@media (max-width: 359px) {
+  :root { --header-h: 64px; }
+  body { font-size: 15px; }
+  .brand-mark { width: 36px; height: 36px; font-size: .8rem; }
+  .brand-name { font-size: .98rem; }
+  .brand-sub { display: none; }
+  .btn { padding: 0 20px; letter-spacing: .14em; }
+  .btn-row .btn { width: 100%; }
+  .service-card { min-height: 380px; }
+  .stat { padding: 20px 12px; }
+}
+
+@media (max-width: 479px) {
+  .hero-meta { gap: 8px 18px; font-size: .7rem; }
+  .eyebrow { letter-spacing: .24em; }
+}
+
+/* Large phones */
+@media (min-width: 480px) {
+  .gallery { columns: 2; }
+  .form-row { grid-template-columns: 1fr 1fr; }
+}
+
+/* Tablets portrait (iPad Mini 768, iPad Air 820) */
+@media (min-width: 768px) {
+  :root { --header-h: 84px; }
+  .brand-mark { width: 48px; height: 48px; font-size: 1.05rem; }
+  .brand-name { font-size: 1.3rem; }
+  .service-grid { grid-template-columns: repeat(2, 1fr); }
+  .stats { grid-template-columns: repeat(4, 1fr); }
+  .film-grid { grid-template-columns: repeat(2, 1fr); }
+  .review-grid { grid-template-columns: repeat(2, 1fr); }
+  .mosaic { grid-template-columns: repeat(3, 1fr); }
+  .mosaic .wide { grid-column: span 2; grid-row: span 2; }
+  .mosaic .wide img { aspect-ratio: auto; height: 100%; }
+  .contact-cards { grid-template-columns: 1fr 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .scroll-cue { display: block; }
+  .step { grid-template-columns: 110px 1fr; padding: 40px 0; }
+  .step::before { font-size: 2.6rem; }
+}
+
+/* Tablets landscape / small laptops (1024) */
+@media (min-width: 1024px) {
+  .split { grid-template-columns: 1fr 1fr; }
+  .split--reverse .split-media { order: 2; }
+  .service-detail { grid-template-columns: 1.1fr 1fr; }
+  .service-detail:nth-child(even) .media { order: 2; }
+  .gallery { columns: 3; }
+  .service-grid { grid-template-columns: repeat(3, 1fr); }
+  .service-card { min-height: 520px; }
+  .film-grid { grid-template-columns: repeat(3, 1fr); }
+  .review-grid { grid-template-columns: repeat(3, 1fr); }
+  .contact-grid { grid-template-columns: 1fr 1.15fr; }
+  .contact-cards { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1.4fr 1fr 1fr 1.2fr; }
+  .steps--grid { grid-template-columns: repeat(2, 1fr); column-gap: 60px; }
+}
+
+/* Desktop navigation appears inline from 1280px */
+@media (min-width: 1280px) {
+  .nav-toggle { display: none; }
+  .site-nav {
+    position: static; inset: auto; background: none; padding: 0; opacity: 1; visibility: visible;
+    flex-direction: row; align-items: center; gap: 28px; overflow: visible;
+  }
+  .nav-list { flex-direction: row; gap: clamp(14px, 1.6vw, 28px); }
+  .nav-list a {
+    min-height: 44px; border: 0; position: relative;
+    font: 500 .74rem/1 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-2);
+  }
+  .nav-list a::after { content: ""; position: absolute; left: 0; right: 100%; bottom: 10px; height: 1px; background: var(--gold); transition: right .35s; }
+  .nav-list a:hover::after, .nav-list a[aria-current="page"]::after { right: 0; }
+  .nav-cta { margin: 0; display: none; }
+  .nav-cta .btn { width: auto; min-height: 44px; padding: 0 22px; }
+  .nav-contact { display: none; }
+  body.menu-open { overflow: auto; }
+}
+
+@media (min-width: 1280px) {
+  .brand-sub { display: none; }
+  .gallery { columns: 3; column-gap: 18px; }
+  .gallery figure { margin-bottom: 18px; }
+  .mosaic { grid-template-columns: repeat(4, 1fr); gap: 16px; }
+}
+
+/* Large desktop (1440, 1920) */
+@media (min-width: 1440px) {
+  :root { --max: 1400px; }
+  .nav-cta { display: block; }
+  .brand-sub { display: block; }
+  body { font-size: 17px; }
+}
+@media (min-width: 1800px) {
+  :root { --max: 1600px; }
+  .gallery { columns: 4; }
+}
+
+/* Short landscape phones */
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero { min-height: 560px; }
+  .site-nav { justify-content: flex-start; }
+  .nav-list a { min-height: 46px; font-size: 1.4rem; }
+}
